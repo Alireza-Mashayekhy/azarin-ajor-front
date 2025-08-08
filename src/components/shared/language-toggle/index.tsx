@@ -39,7 +39,7 @@ export function LanguageToggle() {
     return (
         <DropdownMenu modal={false}>
             <DropdownMenuTrigger asChild>
-                <Button variant="outline" size="icon" className="rounded-full">
+                <Button size="icon">
                     <Globe className="size-4" />
                 </Button>
             </DropdownMenuTrigger>
