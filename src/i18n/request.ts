@@ -14,6 +14,9 @@ export default getRequestConfig(async ({ requestLocale }) => {
         messages: {
             // landing pages
             ...(await import(`../../messages/${locale}/home.json`)).default,
+
+            // layout
+            ...(await import(`../../messages/${locale}/header.json`)).default,
         },
     };
 });

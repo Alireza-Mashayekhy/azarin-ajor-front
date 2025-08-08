@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import '../globals.css';
-import { NextIntlClientProvider } from 'next-intl';
+import { NextIntlClientProvider, useLocale } from 'next-intl';
 import { ThemeProvider } from '@/providers/theme-provider';
 import { Toaster } from '@/components/ui/sonner';
 import ApiProvider from '@/providers/api-provider';
@@ -27,8 +27,9 @@ export default function RootLayout({
 }: Readonly<{
     children: React.ReactNode;
 }>) {
+    const locale = useLocale();
     return (
-        <html lang="en">
+        <html lang="en" dir={locale === 'fa' ? 'rtl' : 'ltr'}>
             <body
                 className={`${geistSans.variable} ${geistMono.variable} antialiased`}
             >

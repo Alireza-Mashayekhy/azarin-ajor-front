@@ -1,9 +1,17 @@
 import { Link } from '@/i18n/navigation';
+import Image from 'next/image';
 
 export default function Logo() {
     return (
-        <Link href="/" className="logo font-bold text-2xl text-primary">
-            Bookino
-        </Link>
+        <div className="relative h-16 aspect-video">
+            <Link href="/" className="w-fit">
+                <Image
+                    src="/logo.webp"
+                    alt="Logo"
+                    fill
+                    className="object-contain"
+                />
+            </Link>
+        </div>
     );
 }

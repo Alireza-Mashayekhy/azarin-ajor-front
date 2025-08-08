@@ -39,12 +39,8 @@ export function LanguageToggle() {
     return (
         <DropdownMenu modal={false}>
             <DropdownMenuTrigger asChild>
-                <Button
-                    variant="secondary"
-                    size="icon"
-                    className="rounded-full"
-                >
-                    <Globe className="size-4 text-primary" />
+                <Button variant="outline" size="icon" className="rounded-full">
+                    <Globe className="size-4" />
                 </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="font-medium">
