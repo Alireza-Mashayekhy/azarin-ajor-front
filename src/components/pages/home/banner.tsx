@@ -42,7 +42,7 @@ export default function HomeBanner() {
                 }}
                 plugins={[
                     Autoplay({
-                        delay: 2000,
+                        delay: 5000,
                     }),
                 ]}
             >
