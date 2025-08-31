@@ -8,7 +8,7 @@ export default function RootLayout({
     return (
         <>
             <Header />
-            {children}
+            <div className="pt-16">{children}</div>
         </>
     );
 }
