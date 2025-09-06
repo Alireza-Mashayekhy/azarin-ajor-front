@@ -1,11 +1,13 @@
+import '../globals.css';
+
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
-import '../globals.css';
 import { NextIntlClientProvider, useLocale } from 'next-intl';
-import { ThemeProvider } from '@/providers/theme-provider';
+import NextTopLoader from 'nextjs-toploader';
+
 import { Toaster } from '@/components/ui/sonner';
 import ApiProvider from '@/providers/api-provider';
-import NextTopLoader from 'nextjs-toploader';
+import { ThemeProvider } from '@/providers/theme-provider';
 
 const geistSans = Geist({
     variable: '--font-geist-sans',
