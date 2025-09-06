@@ -9,13 +9,9 @@ interface DesktopNavigationProps {
 
 export const DesktopNavigation = ({ items }: DesktopNavigationProps) => {
     return (
-        <nav className="hidden lg:flex items-center gap-5">
+        <nav className='hidden lg:flex items-center gap-5'>
             {items.map((item) => (
-                <Link
-                    href={item.href}
-                    key={item.href}
-                    className="hover:underline text-primary font-semibold transition-colors"
-                >
+                <Link href={item.href} key={item.href} className='hover:underline transition-colors'>
                     {item.label}
                 </Link>
             ))}

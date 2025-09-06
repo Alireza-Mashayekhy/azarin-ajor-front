@@ -1,18 +1,19 @@
 'use client';
 import { Check, Globe } from 'lucide-react';
+import { useParams } from 'next/navigation';
+import { Locale, useLocale } from 'next-intl';
+import { startTransition } from 'react';
+
+import { usePathname, useRouter } from '@/i18n/navigation';
+import { languages } from '@/i18n/routing';
 
 import { Button } from '../../ui/button';
 import {
     DropdownMenu,
     DropdownMenuContent,
     DropdownMenuItem,
-    DropdownMenuTrigger,
+    DropdownMenuTrigger
 } from '../../ui/dropdown-menu';
-import { languages } from '@/i18n/routing';
-import { Locale, useLocale } from 'next-intl';
-import { startTransition } from 'react';
-import { usePathname, useRouter } from '@/i18n/navigation';
-import { useParams } from 'next/navigation';
 
 export function LanguageToggle() {
     const router = useRouter();
@@ -20,9 +21,7 @@ export function LanguageToggle() {
     const params = useParams();
     const currentLocale = useLocale();
 
-    const selectedLanguage = languages.find(
-        (lang) => lang.locale === currentLocale
-    );
+    const selectedLanguage = languages.find((lang) => lang.locale === currentLocale);
 
     const handleChangeLabguage = (newLocale: Locale) => {
         startTransition(() => {
@@ -39,23 +38,20 @@ export function LanguageToggle() {
     return (
         <DropdownMenu modal={false}>
             <DropdownMenuTrigger asChild>
-                <Button size="icon">
-                    <Globe className="size-4" />
+                <Button size='icon' variant='outline'>
+                    <Globe className='size-4' />
                 </Button>
             </DropdownMenuTrigger>
-            <DropdownMenuContent align="end" className="font-medium">
+            <DropdownMenuContent align='end' className='font-medium'>
                 {languages.map((language, index) => (
                     <DropdownMenuItem
                         key={index}
-                        className="flex justify-between items-center gap-2"
-                        onClick={() => handleChangeLabguage(language.locale)}
-                    >
-                        <div className="flex items-center gap-2">
+                        className='flex justify-between items-center gap-2'
+                        onClick={() => handleChangeLabguage(language.locale)}>
+                        <div className='flex items-center gap-2'>
                             <span>{language.internalName}</span>
                         </div>
-                        {language.locale === selectedLanguage?.locale && (
-                            <Check className="h-4 w-4" />
-                        )}
+                        {language.locale === selectedLanguage?.locale && <Check className='h-4 w-4' />}
                     </DropdownMenuItem>
                 ))}
             </DropdownMenuContent>

@@ -1,7 +1,7 @@
-import { ThemeToggle } from '../shared/theme-toggle';
+import { useTranslations } from 'next-intl';
+
 import { LanguageToggle } from '../shared/language-toggle';
 import { Button } from '../ui/button';
-import { useTranslations } from 'next-intl';
 
 interface HeaderControlsProps {
     isMobile?: boolean;
@@ -12,15 +12,16 @@ export const HeaderControls = ({ isMobile = false }: HeaderControlsProps) => {
 
     if (isMobile) {
         return (
-            <div className="lg:hidden flex items-center gap-2">
-                <Button size="sm">{t('consultation')}</Button>
+            <div className='lg:hidden flex items-center gap-2'>
+                <Button size='sm' className='text-xs'>
+                    {t('consultation')}
+                </Button>
             </div>
         );
     }
 
     return (
-        <div className="hidden lg:flex items-center gap-2">
-            <ThemeToggle />
+        <div className='hidden lg:flex items-center gap-2'>
             <LanguageToggle />
             <Button>{t('consultation')}</Button>
         </div>
