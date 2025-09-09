@@ -1,62 +1,25 @@
 'use client';
 
-import Autoplay from 'embla-carousel-autoplay';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 
 import { Button } from '@/components/ui/button';
-import { Carousel, CarouselContent, CarouselItem } from '@/components/ui/carousel';
 import { Link } from '@/i18n/navigation';
-
-interface BannerSlide {
-    id: number;
-    image: string;
-}
-
-const bannerData: BannerSlide[] = [
-    {
-        id: 1,
-        image: '/home/banner_1.png'
-    },
-    {
-        id: 2,
-        image: '/home/banner_1.png'
-    },
-    {
-        id: 3,
-        image: '/home/banner_1.png'
-    }
-];
 
 export default function HomeBanner() {
     const t = useTranslations('hero');
 
     return (
         <div className='relative w-full' data-testid='banner-container'>
-            <Carousel
-                opts={{
-                    loop: true
-                }}
-                plugins={[
-                    Autoplay({
-                        delay: 5000
-                    })
-                ]}>
-                <CarouselContent>
-                    {bannerData.map((slide) => (
-                        <CarouselItem key={slide.id} className='!pl-0'>
-                            <div className='w-full relative aspect-[0.7] sm:aspect-[1.2] lg:aspect-video'>
-                                <Image
-                                    src={slide.image}
-                                    alt={slide.id.toString()}
-                                    fill
-                                    className='object-cover'
-                                />
-                            </div>
-                        </CarouselItem>
-                    ))}
-                </CarouselContent>{' '}
-            </Carousel>
+            <div className='w-full relative h-[calc(100vh-48px)] sm:h-[calc(100vh-64px)]'>
+                <Image
+                    src='/home/banner_1.png'
+                    alt='home banner'
+                    fill
+                    className='object-cover'
+                    loading='eager'
+                />
+            </div>
 
             <div className='absolute w-full h-full top-0 left-0 z-10 bg-black/60 flex items-center justify-center **:px-8'>
                 <div className='text-center text-white max-w-4xl'>
