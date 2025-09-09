@@ -2,7 +2,7 @@ import HomeBanner from '@/components/pages/home/banner';
 
 export default function Home() {
     return (
-        <div>
+        <div className='h-[200vh]'>
             <HomeBanner />
         </div>
     );
