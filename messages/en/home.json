@@ -36,6 +36,11 @@
         "experience": "Years Experience",
         "satisfaction": "Client Satisfaction"
       }
+    },
+    "top_products": {
+      "title": "Top Products",
+      "subtitle": "Discover our innovative construction products designed to enhance efficiency and sustainability.",
+      "cta": "View all products"
     }
   }
 }

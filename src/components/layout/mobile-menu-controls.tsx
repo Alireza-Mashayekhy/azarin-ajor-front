@@ -1,4 +1,4 @@
-import { LanguageToggle } from '../shared/language-toggle';
+import { LanguageToggle } from '../shared/language_toggle';
 
 export const MobileMenuControls = () => {
     return (

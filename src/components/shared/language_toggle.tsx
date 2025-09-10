@@ -7,13 +7,13 @@ import { startTransition } from 'react';
 import { usePathname, useRouter } from '@/i18n/navigation';
 import { languages } from '@/i18n/routing';
 
-import { Button } from '../../ui/button';
+import { Button } from '../ui/button';
 import {
     DropdownMenu,
     DropdownMenuContent,
     DropdownMenuItem,
     DropdownMenuTrigger
-} from '../../ui/dropdown-menu';
+} from '../ui/dropdown-menu';
 
 export function LanguageToggle() {
     const router = useRouter();

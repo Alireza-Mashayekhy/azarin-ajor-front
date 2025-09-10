@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl';
 
-import { LanguageToggle } from '../shared/language-toggle';
+import { LanguageToggle } from '../shared/language_toggle';
 import { Button } from '../ui/button';
 
 interface HeaderControlsProps {
