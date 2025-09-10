@@ -29,7 +29,7 @@ export default function HomeFeatures() {
             <p className='text-lg text-primary-3 max-w-2xl mx-auto text-center mb-8'>{t('subtitle')}</p>
             <div className='grid grid-cols-2 md:grid-cols-4 gap-5'>
                 {items.map((item) => (
-                    <div key={item.key} className='flex flex-col gap-2 bg-background p-3 rounded-xl shadow'>
+                    <div key={item.key} className='flex flex-col gap-2 bg-background p-5 rounded-xl shadow'>
                         <item.icon className='size-8 text-primary' />
                         <h3 className='text-xl font-bold text-primary-5'>{t(`items.${item.key}.title`)}</h3>
                         <p className='text-primary-3 text-sm'>{t(`items.${item.key}.description`)}</p>

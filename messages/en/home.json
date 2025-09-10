@@ -28,6 +28,14 @@
           "description": "Our team of experienced professionals provides guidance and support throughout the entire project lifecycle."
         }
       }
+    },
+    "stats": {
+      "items": {
+        "projects": "Projects Completed",
+        "employees": "Expert Employees",
+        "experience": "Years Experience",
+        "satisfaction": "Client Satisfaction"
+      }
     }
   }
 }
