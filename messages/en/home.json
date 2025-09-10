@@ -1,78 +1,33 @@
 {
-  "hero": {
-    "title": "Azarin Ajar - Leading Brick Manufacturer in Iran",
-    "subtitle": "Premium Quality Building and Facade Bricks with 30 Years of Experience",
-    "description": "Leading manufacturer of building, facade, and decorative bricks using the most advanced technologies. We provide high-quality products at competitive prices for construction and infrastructure projects.",
-    "cta": "View Products",
-    "secondaryCta": "Request Free Consultation"
-  },
-  "features": {
-    "title": "Why Choose Azarin Ajar?",
-    "subtitle": "Our Competitive Advantages in the Brick Industry",
-    "items": [
-      {
-        "title": "Premium Quality",
-        "description": "Using the finest raw materials and strict quality control throughout the entire production process"
-      },
-      {
-        "title": "30 Years Experience",
-        "description": "Over three decades of expertise in manufacturing building and facade bricks"
-      },
-      {
-        "title": "Advanced Technology",
-        "description": "State-of-the-art machinery and modern European production lines"
-      },
-      {
-        "title": "After-Sales Support",
-        "description": "Complete support and expert consultation throughout your project"
+  "home": {
+    "hero": {
+      "title": "Azarin Ajar - Leading Brick Manufacturer in Iran",
+      "subtitle": "Premium Quality Building and Facade Bricks with 30 Years of Experience",
+      "description": "Leading manufacturer of building, facade, and decorative bricks using the most advanced technologies. We provide high-quality products at competitive prices for construction and infrastructure projects.",
+      "cta": "View Products",
+      "secondaryCta": "Request Free Consultation"
+    },
+    "features": {
+      "title": "Our Key Features",
+      "subtitle": "We pride ourselves on delivering exceptional service and innovative solutions for all your construction needs.",
+      "items": {
+        "quality": {
+          "title": "Quality Assurance",
+          "description": "Our rigorous quality control processes ensure that every project meets the highest standards of excellence."
+        },
+        "sustainable": {
+          "title": "Sustainable Building",
+          "description": "We integrate eco-friendly materials and energy-efficient designs to minimize environmental impact."
+        },
+        "delivery": {
+          "title": "On-Time Delivery",
+          "description": "We understand the importance of deadlines and are committed to completing projects on schedule."
+        },
+        "support": {
+          "title": "Expert Support",
+          "description": "Our team of experienced professionals provides guidance and support throughout the entire project lifecycle."
+        }
       }
-    ]
-  },
-  "products": {
-    "title": "Our Products",
-    "subtitle": "Various Types of Building and Facade Bricks",
-    "categories": [
-      {
-        "name": "Building Bricks",
-        "description": "Durable and high-quality bricks for construction projects"
-      },
-      {
-        "name": "Facade Bricks",
-        "description": "Beautiful and resistant bricks for building exteriors"
-      },
-      {
-        "name": "Decorative Bricks",
-        "description": "Artistic and decorative bricks for interior design"
-      }
-    ]
-  },
-  "about": {
-    "title": "About Azarin Ajar",
-    "description": "Azarin Ajar Company, with over 30 years of experience in the brick manufacturing industry, is one of the pioneers in this field in Iran. We produce products that meet international standards using the most advanced technologies and high-quality raw materials.",
-    "stats": [
-      {
-        "number": "30+",
-        "label": "Years Experience"
-      },
-      {
-        "number": "1000+",
-        "label": "Successful Projects"
-      },
-      {
-        "number": "50+",
-        "label": "Product Types"
-      }
-    ]
-  },
-  "contact": {
-    "title": "Contact Us",
-    "subtitle": "We're Ready to Answer Your Questions",
-    "phone": "+98-21-12345678",
-    "email": "info@Azarin-ajor.ir",
-    "address": "Tehran, Valiasr Street, No. 123"
-  },
-  "seo": {
-    "keywords": "building bricks, facade bricks, decorative bricks, brick manufacturer, high quality bricks, durable bricks, Iran bricks, Azarin Ajar, Tehran building bricks, Tehran facade bricks, construction materials, building materials, clay bricks, ceramic bricks, architectural bricks",
-    "description": "Azarin Ajar - Leading manufacturer of building, facade, and decorative bricks in Iran. We provide high-quality products at competitive prices with 30 years of experience in the brick industry."
+    }
   }
 }

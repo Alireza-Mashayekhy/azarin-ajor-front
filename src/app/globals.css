@@ -162,7 +162,7 @@
 
     html::-webkit-scrollbar-thumb,
     body::-webkit-scrollbar-thumb {
-        background: var(--primary) !important;
+        background: var(--primary-3) !important;
         border-radius: 10px !important;
         border: 2px solid transparent !important;
         background-clip: content-box !important;
@@ -171,7 +171,7 @@
 
     html::-webkit-scrollbar-thumb:hover,
     body::-webkit-scrollbar-thumb:hover {
-        background: color-mix(in srgb, var(--primary) 80%, black) !important;
+        background: color-mix(in srgb, var(--primary-3) 80%, black) !important;
         background-clip: content-box !important;
     }
 
@@ -183,13 +183,13 @@
     /* اسکرول‌بار اصلی برای حالت تاریک */
     .dark html::-webkit-scrollbar-thumb,
     .dark body::-webkit-scrollbar-thumb {
-        background: var(--primary) !important;
+        background: var(--primary-3) !important;
         background-clip: content-box !important;
     }
 
     .dark html::-webkit-scrollbar-thumb:hover,
     .dark body::-webkit-scrollbar-thumb:hover {
-        background: color-mix(in srgb, var(--primary) 80%, white) !important;
+        background: color-mix(in srgb, var(--primary-3) 80%, white) !important;
         background-clip: content-box !important;
     }
 }
@@ -243,7 +243,7 @@
     /* اسکرول‌بار زیبا با رنگ پرایمری */
     .custom-scrollbar {
         scrollbar-width: thin;
-        scrollbar-color: var(--primary) transparent;
+        scrollbar-color: var(--primary-3) transparent;
     }
 
     .custom-scrollbar::-webkit-scrollbar {
@@ -257,7 +257,7 @@
     }
 
     .custom-scrollbar::-webkit-scrollbar-thumb {
-        background: var(--primary);
+        background: var(--primary-3);
         border-radius: 10px;
         border: 2px solid transparent;
         background-clip: content-box;
@@ -265,7 +265,7 @@
     }
 
     .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-        background: color-mix(in srgb, var(--primary) 80%, black);
+        background: color-mix(in srgb, var(--primary-3) 80%, black);
         background-clip: content-box;
     }
 
@@ -275,12 +275,12 @@
 
     /* اسکرول‌بار برای حالت تاریک */
     .dark .custom-scrollbar::-webkit-scrollbar-thumb {
-        background: var(--primary);
+        background: var(--primary-3);
         background-clip: content-box;
     }
 
     .dark .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-        background: color-mix(in srgb, var(--primary) 80%, white);
+        background: color-mix(in srgb, var(--primary-3) 80%, white);
         background-clip: content-box;
     }
 }

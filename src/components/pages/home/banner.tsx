@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Link } from '@/i18n/navigation';
 
 export default function HomeBanner() {
-    const t = useTranslations('hero');
+    const t = useTranslations('home.hero');
 
     return (
         <div className='relative w-full' data-testid='banner-container'>
