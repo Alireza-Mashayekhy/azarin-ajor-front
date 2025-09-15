@@ -41,6 +41,11 @@
       "title": "Top Products",
       "subtitle": "Discover our innovative construction products designed to enhance efficiency and sustainability.",
       "cta": "View all products"
+    },
+    "blog": {
+      "title": "Latest News",
+      "subtitle": "Stay updated with the latest news and insights from our team.",
+      "cta": "View all blogs"
     }
   }
 }
