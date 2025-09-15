@@ -38,20 +38,36 @@ export function LanguageToggle() {
     return (
         <DropdownMenu modal={false}>
             <DropdownMenuTrigger asChild>
-                <Button size='icon' variant='outline'>
+                <Button
+                    size='icon'
+                    variant='outline'
+                    aria-label={`Change language. Current language: ${
+                        selectedLanguage?.internalName || 'Unknown'
+                    }`}
+                    title={`Change language. Current language: ${
+                        selectedLanguage?.internalName || 'Unknown'
+                    }`}>
                     <Globe className='size-4' />
                 </Button>
             </DropdownMenuTrigger>
-            <DropdownMenuContent align='end' className='font-medium'>
+            <DropdownMenuContent
+                align='end'
+                className='font-medium'
+                role='menu'
+                aria-label='Language selection menu'>
                 {languages.map((language, index) => (
                     <DropdownMenuItem
                         key={index}
                         className='flex justify-between items-center gap-2'
-                        onClick={() => handleChangeLabguage(language.locale)}>
+                        onClick={() => handleChangeLabguage(language.locale)}
+                        aria-label={`Switch to ${language.internalName}`}
+                        role='menuitem'>
                         <div className='flex items-center gap-2'>
                             <span>{language.internalName}</span>
                         </div>
-                        {language.locale === selectedLanguage?.locale && <Check className='h-4 w-4' />}
+                        {language.locale === selectedLanguage?.locale && (
+                            <Check className='h-4 w-4' aria-hidden='true' />
+                        )}
                     </DropdownMenuItem>
                 ))}
             </DropdownMenuContent>

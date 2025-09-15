@@ -53,7 +53,6 @@ export const apiWithAuthV2 = axios.create({
 });
 
 // Request interceptor to dynamically add token
-// eslint-disable-next-line no-explicit-any
 const addAuthHeader = (config: any) => {
     const token = Cookies.get('token');
     if (token) {
@@ -63,7 +62,6 @@ const addAuthHeader = (config: any) => {
 };
 
 // Interceptor برای مدیریت خطاها
-// eslint-disable-next-line no-explicit-any
 const handleApiError = (error: any) => {
     if (error.response) {
         const { status, data } = error.response;

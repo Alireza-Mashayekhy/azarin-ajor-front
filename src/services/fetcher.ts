@@ -1,5 +1,5 @@
-import { getLocale } from 'next-intl/server';
 import { cookies } from 'next/headers';
+import { getLocale } from 'next-intl/server';
 
 const baseURL = process.env.NEXT_PUBLIC_BASE_URL;
 const baseURLV2 = process.env.NEXT_PUBLIC_SSR_URL_V2;
@@ -38,7 +38,6 @@ export async function fetcher(url: string, options?: RequestInit, settings?: Set
         }
 
         return res;
-        // eslint-disable-next-line no-explicit-any
     } catch (error: any) {
         console.error('Fetcher error:', error);
 

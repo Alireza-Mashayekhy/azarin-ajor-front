@@ -11,7 +11,7 @@ export default function HomeBanner() {
 
     return (
         <div className='relative w-full' data-testid='banner-container'>
-            <div className='w-full relative h-[calc(100vh-48px)] sm:h-[calc(100vh-64px)]'>
+            <div className='w-full relative max-h-screen h-[calc(100vh-48px)] sm:h-[calc(100vh-64px)]'>
                 <Image
                     src='/home/banner_1.png'
                     alt='home banner'
