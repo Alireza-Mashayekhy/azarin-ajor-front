@@ -1,8 +1,7 @@
 'use client';
 
-import { Sheet, SheetContent } from '../ui/sheet';
+import { Sheet, SheetContent } from '../../ui/sheet';
 import { MobileMenuContent } from './mobile-menu-content';
-import { MobileMenuHeader } from './mobile-menu-header';
 
 interface MobileMenuProps {
     isOpen: boolean;
@@ -16,10 +15,7 @@ interface MobileMenuProps {
 export const MobileMenu = ({ isOpen, onClose, items }: MobileMenuProps) => {
     return (
         <Sheet open={isOpen} onOpenChange={onClose}>
-            <SheetContent
-                side="right"
-                className="w-[300px] sm:w-[400px] p-0 pt-7"
-            >
+            <SheetContent side='right' className='w-[300px] sm:w-[400px] p-0 pt-7'>
                 {/* <MobileMenuHeader /> */}
                 <MobileMenuContent items={items} onClose={onClose} />
             </SheetContent>

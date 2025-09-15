@@ -16,6 +16,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
 
             // layout
             ...(await import(`../../messages/${locale}/header.json`)).default,
+            ...(await import(`../../messages/${locale}/footer.json`)).default,
 
             // blog
             ...(await import(`../../messages/${locale}/blog.json`)).default

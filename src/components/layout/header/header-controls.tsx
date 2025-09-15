@@ -1,7 +1,7 @@
 import { useTranslations } from 'next-intl';
 
-import { LanguageToggle } from '../shared/language_toggle';
-import { Button } from '../ui/button';
+import { LanguageToggle } from '../../shared/language_toggle';
+import { Button } from '../../ui/button';
 
 interface HeaderControlsProps {
     isMobile?: boolean;

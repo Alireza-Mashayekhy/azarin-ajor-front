@@ -3,7 +3,7 @@
 import { useTranslations } from 'next-intl';
 import { useState } from 'react';
 
-import Logo from '../shared/logo';
+import Logo from '../../shared/logo';
 import { DesktopNavigation } from './desktop-navigation';
 import { HeaderControls } from './header-controls';
 import { MobileMenu } from './mobile-menu';

@@ -4,7 +4,7 @@ import '../not-found.css';
 
 import React from 'react';
 
-import { Header } from '@/components/layout/header';
+import { Header } from '@/components/layout/header/header';
 
 export default function NotFound() {
     return (
