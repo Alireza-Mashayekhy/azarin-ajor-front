@@ -42,6 +42,36 @@
     "productsFound": "محصول یافت شد",
     "productFound": "محصول یافت شد",
     "pageInfo": "صفحه {page} از {totalPages}",
-    "tryAdjusting": "سعی کنید معیارهای جستجوی خود را تنظیم کنید یا سایر دسته‌بندی‌های ما را مرور کنید."
+    "tryAdjusting": "سعی کنید معیارهای جستجوی خود را تنظیم کنید یا سایر دسته‌بندی‌های ما را مرور کنید.",
+    "single": {
+      "backToProducts": "بازگشت به محصولات",
+      "productDetails": "جزئیات محصول",
+      "specifications": "مشخصات فنی",
+      "features": "ویژگی‌ها",
+      "description": "توضیحات",
+      "relatedProducts": "محصولات مرتبط",
+      "addToCart": "افزودن به سبد خرید",
+      "buyNow": "خرید فوری",
+      "contactForPrice": "تماس برای قیمت",
+      "shareProduct": "اشتراک گذاری محصول",
+      "productCode": "کد محصول",
+      "brand": "برند",
+      "warranty": "گارانتی",
+      "delivery": "تحویل",
+      "support": "پشتیبانی",
+      "reviews": "نظرات",
+      "rating": "امتیاز",
+      "gallery": "گالری تصاویر",
+      "zoom": "بزرگنمایی",
+      "nextImage": "تصویر بعدی",
+      "prevImage": "تصویر قبلی",
+      "technicalSpecs": "مشخصات فنی",
+      "dimensions": "ابعاد",
+      "weight": "وزن",
+      "material": "جنس",
+      "color": "رنگ",
+      "origin": "کشور سازنده",
+      "certifications": "گواهینامه‌ها"
+    }
   }
 }

@@ -42,6 +42,36 @@
     "productsFound": "products found",
     "productFound": "product found",
     "pageInfo": "Page {page} of {totalPages}",
-    "tryAdjusting": "Try adjusting your search criteria or browse our other categories."
+    "tryAdjusting": "Try adjusting your search criteria or browse our other categories.",
+    "single": {
+      "backToProducts": "Back to Products",
+      "productDetails": "Product Details",
+      "specifications": "Specifications",
+      "features": "Features",
+      "description": "Description",
+      "relatedProducts": "Related Products",
+      "addToCart": "Add to Cart",
+      "buyNow": "Buy Now",
+      "contactForPrice": "Contact for Price",
+      "shareProduct": "Share Product",
+      "productCode": "Product Code",
+      "brand": "Brand",
+      "warranty": "Warranty",
+      "delivery": "Delivery",
+      "support": "Support",
+      "reviews": "Reviews",
+      "rating": "Rating",
+      "gallery": "Image Gallery",
+      "zoom": "Zoom",
+      "nextImage": "Next Image",
+      "prevImage": "Previous Image",
+      "technicalSpecs": "Technical Specifications",
+      "dimensions": "Dimensions",
+      "weight": "Weight",
+      "material": "Material",
+      "color": "Color",
+      "origin": "Country of Origin",
+      "certifications": "Certifications"
+    }
   }
 }
