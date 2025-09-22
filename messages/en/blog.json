@@ -29,6 +29,33 @@
       "Technology Consulting",
       "Technical Support",
       "Specialized Training"
-    ]
+    ],
+    "single": {
+      "backToBlogs": "Back to Blog",
+      "readTime": "Read time",
+      "minutes": "minutes",
+      "publishedOn": "Published on",
+      "author": "Author",
+      "category": "Category",
+      "tags": "Tags",
+      "shareArticle": "Share Article",
+      "relatedPosts": "Related Posts",
+      "tableOfContents": "Table of Contents",
+      "nextPost": "Next Post",
+      "prevPost": "Previous Post",
+      "comments": "Comments",
+      "leaveComment": "Leave a Comment",
+      "newsletter": "Newsletter",
+      "subscribeNewsletter": "Subscribe to Newsletter",
+      "newsletterDesc": "Get our latest articles and news",
+      "yourEmail": "Your Email",
+      "subscribe": "Subscribe",
+      "socialShare": "Share on Social Media",
+      "copyLink": "Copy Link",
+      "linkCopied": "Link Copied",
+      "aboutAuthor": "About the Author",
+      "authorBio": "Author Biography",
+      "moreFromAuthor": "More from this Author"
+    }
   }
 }

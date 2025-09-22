@@ -29,6 +29,33 @@
       "مشاوره فناوری",
       "پشتیبانی فنی",
       "آموزش تخصصی"
-    ]
+    ],
+    "single": {
+      "backToBlogs": "بازگشت به وبلاگ",
+      "readTime": "زمان مطالعه",
+      "minutes": "دقیقه",
+      "publishedOn": "منتشر شده در",
+      "author": "نویسنده",
+      "category": "دسته‌بندی",
+      "tags": "برچسب‌ها",
+      "shareArticle": "اشتراک گذاری مقاله",
+      "relatedPosts": "مقالات مرتبط",
+      "tableOfContents": "فهرست مطالب",
+      "nextPost": "مقاله بعدی",
+      "prevPost": "مقاله قبلی",
+      "comments": "نظرات",
+      "leaveComment": "نظر بدهید",
+      "newsletter": "خبرنامه",
+      "subscribeNewsletter": "عضویت در خبرنامه",
+      "newsletterDesc": "آخرین مقالات و اخبار ما را دریافت کنید",
+      "yourEmail": "ایمیل شما",
+      "subscribe": "عضویت",
+      "socialShare": "اشتراک در شبکه‌های اجتماعی",
+      "copyLink": "کپی لینک",
+      "linkCopied": "لینک کپی شد",
+      "aboutAuthor": "درباره نویسنده",
+      "authorBio": "بیوگرافی نویسنده",
+      "moreFromAuthor": "مقالات بیشتر از این نویسنده"
+    }
   }
 }
