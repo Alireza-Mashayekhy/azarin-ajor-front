@@ -11,10 +11,10 @@ export type RHFTextAreaProps = React.ComponentProps<'textarea'> & {
     readOnly?: boolean;
     className?: string;
     label?: React.ReactNode;
-    optional?: boolean;
+    required?: boolean;
 };
 
-export default function RHFTextArea({ name, className, label, optional, ...other }: RHFTextAreaProps) {
+export default function RHFTextArea({ name, className, label, required, ...other }: RHFTextAreaProps) {
     const { control } = useFormContext();
 
     return (
@@ -26,7 +26,7 @@ export default function RHFTextArea({ name, className, label, optional, ...other
                     {label ? (
                         <Label htmlFor={name} className='mb-1'>
                             {label}
-                            {other?.required ? <span className='text-destructive'>*</span> : null}
+                            {required ? <span className='text-destructive'>*</span> : null}
                         </Label>
                     ) : null}
                     <Textarea
@@ -38,7 +38,7 @@ export default function RHFTextArea({ name, className, label, optional, ...other
                         id={name}
                         placeholder={other?.placeholder}
                     />
-                    {error?.message ? <p className='text-xs text-destructive mt-1'>{error.message}</p> : null}
+                    {error?.message ? <p className='text-xs text-destructive'>{error.message}</p> : null}
                 </div>
             )}
         />

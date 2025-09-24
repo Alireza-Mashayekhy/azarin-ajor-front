@@ -11,9 +11,17 @@ export type RHFInputProps = React.ComponentProps<'input'> & {
     readOnly?: boolean;
     className?: string;
     label?: React.ReactNode;
+    required?: boolean;
 };
 
-export default function RHFInput({ name, className, type = 'text', label, ...other }: RHFInputProps) {
+export default function RHFInput({
+    name,
+    className,
+    required,
+    type = 'text',
+    label,
+    ...other
+}: RHFInputProps) {
     const { control } = useFormContext();
 
     return (
@@ -25,7 +33,7 @@ export default function RHFInput({ name, className, type = 'text', label, ...oth
                     {label ? (
                         <Label htmlFor={name} className='mb-1'>
                             {label}
-                            {other?.required ? <span className='text-destructive'>*</span> : null}
+                            {required ? <span className='text-destructive'>*</span> : null}
                         </Label>
                     ) : null}
                     <Input
@@ -38,7 +46,7 @@ export default function RHFInput({ name, className, type = 'text', label, ...oth
                         id={name}
                         placeholder={other?.placeholder}
                     />
-                    {error?.message ? <p className='text-xs text-destructive mt-1'>{error.message}</p> : null}
+                    {error?.message ? <p className='text-xs text-destructive'>{error.message}</p> : null}
                 </div>
             )}
         />
