@@ -71,12 +71,6 @@ const handleApiError = (error: any) => {
                 handleLogout();
                 toast.error('please login');
                 break;
-            default:
-                if (data?.message) {
-                    toast.error(data.message);
-                } else {
-                    toast.error('error');
-                }
         }
     }
 

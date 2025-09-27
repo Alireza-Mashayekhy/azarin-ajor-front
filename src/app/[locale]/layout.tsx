@@ -7,6 +7,7 @@ import NextTopLoader from 'nextjs-toploader';
 
 import { Toaster } from '@/components/ui/sonner';
 import ApiProvider from '@/providers/api-provider';
+import QueryProvider from '@/providers/query-provider';
 import { ThemeProvider } from '@/providers/theme-provider';
 
 const geistSans = Geist({
@@ -35,26 +36,27 @@ export default function RootLayout({
         <html lang={locale} dir={locale === 'fa' ? 'rtl' : 'ltr'}>
             <body className={`${geistSans.variable} ${geistMono.variable} font-auto antialiased`}>
                 <NextIntlClientProvider>
-                    <ApiProvider>
-                        <ThemeProvider
-                            attribute='class'
-                            defaultTheme='system'
-                            enableSystem
-                            disableTransitionOnChange>
-                            <NextTopLoader showSpinner={false} color='#d97706' />
-                            {children}
-                        </ThemeProvider>
-                    </ApiProvider>
+                    <QueryProvider>
+                        <ApiProvider>
+                            <ThemeProvider
+                                attribute='class'
+                                defaultTheme='system'
+                                enableSystem
+                                disableTransitionOnChange>
+                                <NextTopLoader showSpinner={false} color='#d97706' />
+                                {children}
+                                <Toaster
+                                    richColors
+                                    toastOptions={{
+                                        style: {
+                                            border: '2px solid'
+                                        }
+                                    }}
+                                />
+                            </ThemeProvider>
+                        </ApiProvider>
+                    </QueryProvider>
                 </NextIntlClientProvider>
-                <Toaster
-                    theme='light'
-                    richColors
-                    toastOptions={{
-                        style: {
-                            border: '2px solid'
-                        }
-                    }}
-                />
             </body>
         </html>
     );

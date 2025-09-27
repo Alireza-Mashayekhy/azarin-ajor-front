@@ -22,7 +22,10 @@ export default getRequestConfig(async ({ requestLocale }) => {
             ...(await import(`../../messages/${locale}/blog.json`)).default,
 
             // products
-            ...(await import(`../../messages/${locale}/products.json`)).default
+            ...(await import(`../../messages/${locale}/products.json`)).default,
+
+            // auth
+            ...(await import(`../../messages/${locale}/login.json`)).default
         }
     };
 });
