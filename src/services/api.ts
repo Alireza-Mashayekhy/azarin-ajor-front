@@ -5,7 +5,6 @@ import Cookies from 'js-cookie';
 import { toast } from 'sonner';
 
 const baseURL = process.env.NEXT_PUBLIC_BASE_URL;
-const baseURL_V2 = process.env.NEXT_PUBLIC_BASE_URL_V2;
 
 // Simple logout function that doesn't use React hooks
 const handleLogout = () => {
@@ -33,25 +32,6 @@ export const apiWithAuth = axios.create({
         'Content-Type': 'application/json'
     }
 });
-
-// this instance for public endpoints
-export const apiV2 = axios.create({
-    baseURL: baseURL_V2,
-    withCredentials: true,
-    headers: {
-        'Content-Type': 'application/json'
-    }
-});
-
-// this instance for endpoints that need the user token
-export const apiWithAuthV2 = axios.create({
-    baseURL: baseURL_V2,
-    withCredentials: true,
-    headers: {
-        'Content-Type': 'application/json'
-    }
-});
-
 // Request interceptor to dynamically add token
 const addAuthHeader = (config: any) => {
     const token = Cookies.get('token');
@@ -79,10 +59,7 @@ const handleApiError = (error: any) => {
 
 // اضافه کردن request interceptor برای اضافه کردن توکن
 apiWithAuth.interceptors.request.use(addAuthHeader);
-apiWithAuthV2.interceptors.request.use(addAuthHeader);
 
 // اضافه کردن response interceptor برای مدیریت خطاها
 api.interceptors.response.use((response) => response, handleApiError);
 apiWithAuth.interceptors.response.use((response) => response, handleApiError);
-apiV2.interceptors.response.use((response) => response, handleApiError);
-apiWithAuthV2.interceptors.response.use((response) => response, handleApiError);
