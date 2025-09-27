@@ -174,7 +174,7 @@ export default function Table<T>({
                 </div>
             )}
 
-            <div className='rounded-md border'>
+            <div className='rounded-md border overflow-x-auto w-full max-w-[calc(100vw-130px)]'>
                 <table className='w-full'>
                     <thead>
                         {table.getHeaderGroups().map((headerGroup: HeaderGroup<T>) => (
@@ -182,7 +182,7 @@ export default function Table<T>({
                                 {headerGroup.headers.map((header: any) => (
                                     <th
                                         key={header.id}
-                                        className='px-4 py-3 text-start font-medium text-gray-900'>
+                                        className='px-4 py-3 text-start font-medium text-gray-900 whitespace-nowrap'>
                                         {header.isPlaceholder
                                             ? null
                                             : flexRender(header.column.columnDef.header, header.getContext())}
